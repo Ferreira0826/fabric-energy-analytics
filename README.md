@@ -27,7 +27,7 @@ Projeto end-to-end de Engenharia de Dados no **Microsoft Fabric** aplicado ao se
 ## Status
 | Etapa | Status |
 |---|---|
-| 1. Setup e governança | 🔄 Em andamento |
+| 1. Setup e governança | ✅ Concluída |
 | 2. Ingestão e Bronze | ⏳ |
 | 3. Silver | ⏳ |
 | 4. Gold | ⏳ |
