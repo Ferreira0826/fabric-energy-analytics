@@ -1,0 +1,30 @@
+# ===== Segredos e credenciais (NUNCA versionar) =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+secrets/
+**/connection_string*.txt
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# ===== Dados locais (ficam no OneLake, não no Git) =====
+data/
+*.parquet
+*.csv
+*.zip
+
+# ===== Editor / SO =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
